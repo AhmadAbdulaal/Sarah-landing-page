@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<title>Sarah Chen - Web Developer</title>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Inter:wght@400;500;700;900" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#1173d4",
+            "background-light": "#f6f7f8",
+            "background-dark": "#101922",
+          },
+          fontFamily: {
+            "display": ["Inter"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    .text-balance { text-wrap: balance; }
+  </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-800 dark:text-gray-200">
+<div class="relative flex min-h-screen w-full flex-col">
+<div class="flex-grow">
+<header class="sticky top-0 z-20 w-full bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm">
+<div class="container mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex items-center justify-between border-b border-gray-200 dark:border-gray-800 py-4">
+<div class="flex items-center gap-4 text-gray-900 dark:text-white">
+<a class="flex items-center gap-3" href="#">
+<div class="w-8 h-8 text-primary">
+<svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><g clip-path="url(#clip0_6_319)"><path d="M8.57829 8.57829C5.52816 11.6284 3.451 15.5145 2.60947 19.7452C1.76794 23.9758 2.19984 28.361 3.85056 32.3462C5.50128 36.3314 8.29667 39.7376 11.8832 42.134C15.4698 44.5305 19.6865 45.8096 24 45.8096C28.3135 45.8096 32.5302 44.5305 36.1168 42.134C39.7033 39.7375 42.4987 36.3314 44.1494 32.3462C45.8002 28.361 46.2321 23.9758 45.3905 19.7452C44.549 15.5145 42.4718 11.6284 39.4217 8.57829L24 24L8.57829 8.57829Z" fill="currentColor"></path></g><defs><clipPath id="clip0_6_319"><rect fill="white" height="48" width="48"></rect></clipPath></defs></svg>
+</div>
+<h2 class="text-xl font-bold">Portfolio</h2>
+</a>
+</div>
+<div class="flex items-center gap-8">
+<nav class="hidden md:flex items-center gap-6">
+<a class="text-sm font-medium text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors" href="#about">About</a>
+<a class="text-sm font-medium text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors" href="#projects">Projects</a>
+<a class="text-sm font-medium text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors" href="#contact">Contact</a>
+</nav>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC_yKKmBk2cph5UbPX9xyIbrMuo7srt96PLVWrlol5SCuRoDq5LVvjlAg7lu9Q6GJwgd-oXHz5pEFwJRPE1CcesmYaNL0EKQ8_OhjNulha1oxY4gelCyx3lK2RbQjX5uTq0id-iEZPxer1EAT07LH1WONCOTxaJXhOZkNDbE-XMgUqdcjJU0E0Q7G9ae3kkbcTkek1oQ-Z353o4VTgFZn_VRTwoPvy2cY9K-4FQ_tuOL-YFjjXvxHa1DzlfcLeuJH0sEW7PHqcPjoJe");'></div>
+</div>
+</div>
+</div>
+</header>
+<main class="container mx-auto px-4 sm:px-6 lg:px-8 py-8 md:py-16">
+<section class="relative rounded-xl overflow-hidden mb-16 md:mb-24">
+<div class="absolute inset-0 bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBHdG3DQQGzN8lcY8NjYXRb5mgjdE1YpOVb_l-6vhXWiVgJmzaFnO7E8byev42y81J6J8QkIDbhZXjoQscSyG9S3FBGzo-crXDFOtS2r2oEmVFPiHWMTsP-hX2MLBkF6a2ONdidzdhvcA05S43j0LxeTnQwxgrI6h2WyhfubWvzqyg8C688XCjCMVO-ks0hkPGrEIRjQLUCTl0ynsq47HAGIa5ZdIUASIsskAqhBqrI5cX_NS2Yw2C1qCjZrjwEiQpKsW2C-tyP6spZ");'></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-black/20"></div>
+<div class="relative min-h-[50vh] md:min-h-[60vh] flex flex-col items-start justify-end p-8 md:p-16">
+<div class="max-w-2xl text-white">
+<h1 class="text-4xl md:text-6xl font-black tracking-tight mb-4 text-balance">Hi, I'm Sarah Chen</h1>
+<p class="text-base md:text-lg text-gray-200 text-balance">
+                A passionate web developer specializing in creating responsive and user-friendly web applications. With a focus on clean code and innovative solutions, I bring ideas to life.
+              </p>
+<a class="mt-8 inline-block bg-primary text-white font-bold py-3 px-6 rounded-lg hover:bg-primary/90 transition-all duration-300" href="#projects">
+                View Projects
+              </a>
+</div>
+</div>
+</section>
+<section class="py-16 md:py-24 border-t border-gray-200 dark:border-gray-800" id="about">
+<div class="max-w-3xl mx-auto text-center">
+<h2 class="text-3xl md:text-4xl font-bold tracking-tight text-gray-900 dark:text-white mb-6">About Me</h2>
+<p class="text-lg text-gray-600 dark:text-gray-300 text-balance">
+              I am a web developer with over 5 years of experience in building dynamic and scalable web applications. My expertise includes front-end development using React, Angular, and Vue.js, as well as back-end development with Node.js and Python. I am dedicated to staying up-to-date with the latest technologies and industry trends to deliver high-quality solutions.
+            </p>
+</div>
+</section>
+<section class="py-16 md:py-24 border-t border-gray-200 dark:border-gray-800" id="projects">
+<div class="max-w-5xl mx-auto">
+<h2 class="text-3xl md:text-4xl font-bold tracking-tight text-gray-900 dark:text-white mb-12 text-center">Featured Projects</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<div class="bg-white/50 dark:bg-black/20 rounded-xl overflow-hidden group transition-all duration-300 hover:shadow-2xl hover:scale-105">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCejapQoSTT2BqffxqXqjq1-illB-VKFkqYw2ZiJLKmY1OV7NcVbrEOXFwT6C6UjmD1N_C3bpt5DeRQt6vvOp1EB_rqvwEv1pXA4ZdjB61Mp67gt7q4ZUVzxSPymBga_nKykdEAgz7cPoJKI1aGehQ4hgAbaJMMi4joHDG2rak2XX9mPMHS181HI8g3sHjg0AyWSpFsnDOfTBDmmxYD-jrCWdT_6WYvLpxAFrCfKmTOuhH6EFAor8QV7kkYyEgjVwAFi-JXez-x_2ea");'></div>
+<div class="p-6">
+<h3 class="text-xl font-bold text-gray-900 dark:text-white mb-2">E-commerce Platform</h3>
+<p class="text-sm text-gray-600 dark:text-gray-400">A full-featured e-commerce platform with user authentication, product management, and payment integration.</p>
+</div>
+</div>
+<div class="bg-white/50 dark:bg-black/20 rounded-xl overflow-hidden group transition-all duration-300 hover:shadow-2xl hover:scale-105">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDhz_wx7tujKdHCIPQQnr9R5nn5668R-DUDskYX86P22HbDiajB5hstYyNIn_qnxFBazmZo_VHeNCdRQIeR6EB497Zx-jnZIHom26VGm0fqy05az1H_hVpeTvV6HpQcRLp3x27IbtXOlH97XpXLA1nN4MaXwSE64r04c1v6vRgwp_GSAaw7z-YPptWGoOvwOi0_npXgAuTKxEXyS4Xc7v5D9sNzJY1mNPPDaUhjW91uvYYbRgdL52vRpPzCtSYkusikS7leTfj5AJTM");'></div>
+<div class="p-6">
+<h3 class="text-xl font-bold text-gray-900 dark:text-white mb-2">Portfolio Website</h3>
+<p class="text-sm text-gray-600 dark:text-gray-400">A personal portfolio website showcasing my skills, projects, and experience.</p>
+</div>
+</div>
+<div class="bg-white/50 dark:bg-black/20 rounded-xl overflow-hidden group transition-all duration-300 hover:shadow-2xl hover:scale-105">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCBi6Nto6tswtUjMsx1XwXANWPtETP5IYk2e697oaMeFcr-hEWOW79XurS8PhpKDE3JBtegkPeqJHJ5jrXQqrLITM6eQ7hv3px4bIW6Qdjh7Z7oSajdrLGCxVAf9dsq8uR4nAUHKJg56lneCrVE9vm1tBNB7B8s5QFgWO5ofhtvRgSihglXHQrIwGpBZ33XqvyjalKyrCCsTTtyX50cOq_8BmMfkaNE2Vy2gic5hZw5mwa0IfKHzOi89N1PL5A2AB6MLA5LuNtg4j6g");'></div>
+<div class="p-6">
+<h3 class="text-xl font-bold text-gray-900 dark:text-white mb-2">Blog Application</h3>
+<p class="text-sm text-gray-600 dark:text-gray-400">A blog application with user accounts, post creation, and comment functionality.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-16 md:py-24 border-t border-gray-200 dark:border-gray-800" id="contact">
+<div class="max-w-2xl mx-auto text-center">
+<h2 class="text-3xl md:text-4xl font-bold tracking-tight text-gray-900 dark:text-white mb-4 text-balance">Let's Connect</h2>
+<p class="text-lg text-gray-600 dark:text-gray-300 mb-8 text-balance">
+                I'm always open to discussing new projects, creative ideas, or opportunities to be part of your visions. Feel free to reach out!
+              </p>
+<button class="bg-primary text-white font-bold py-3 px-8 rounded-lg hover:bg-primary/90 transition-all duration-300">
+                Contact Me
+              </button>
+</div>
+</section>
+</main>
+</div>
+<footer class="w-full border-t border-gray-200 dark:border-gray-800">
+<div class="container mx-auto px-4 sm:px-6 lg:px-8 py-6 text-center text-sm text-gray-500 dark:text-gray-400">
+<p>© 2024 Sarah Chen. All rights reserved.</p>
+</div>
+</footer>
+</div>
+
+</body></html>
